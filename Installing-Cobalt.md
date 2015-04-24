@@ -8,7 +8,7 @@
     ```shell
     brew update
     brew install mongodb
-    sudo mkdir /data/db
+    sudo mkdir -p /data/db
     sudo chmod -R 777 /data
     mongod  # Launch MongoDB
     ```
