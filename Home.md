@@ -3,3 +3,4 @@ Welcome to the cobalt wiki! Here you'll find information on the structure and ar
 ### Getting Started
 
   - [[Installing Cobalt]]
+  - [[Running]]
