@@ -1,4 +1,4 @@
-### Node.js & MongoDB
+### Prerequisites
 
   - [Node.js][node] ^0.12.0 ([nvm][] recommended)
   - [MongoDB][mongo] ^3.0.2
@@ -15,36 +15,47 @@
 
 ### Fork & clone repositories
 
+Fork the cobalt repositories to your own account:
+
+  - https://github.com/cobalt-io/cobalt
+  - https://github.com/cobalt-io/uoft-food-api
+  - https://github.com/cobalt-io/uoft-building-api
+  - https://github.com/cobalt-io/uoft-course-api
+  - https://github.com/cobalt-io/uoft-scrapers
+  - https://github.com/cobalt-io/user
+
 ```shell
-cd cobalt-io/
+mkdir cobalt-io && cd cobalt-io
 git clone git@github.com:<user>/cobalt.git
 git clone git@github.com:<user>/uoft-building-api.git
 git clone git@github.com:<user>/uoft-course-api.git
 git clone git@github.com:<user>/uoft-food-api.git
-git clone git@github.com:<user>/user.git
 git clone git@github.com:<user>/uoft-scrapers.git
+git clone git@github.com:<user>/user.git
 ```
 
 ### npm link repos to cobalt
 
+This will create symlinks in `cobalt/node_modules` so changes in `uoft-building-api/`, `uoft-course-api/` are reflected immediately in `cobalt/node_modules`.
+
 ```shell
-cd cobalt-io/uoft-building-api/
+cd uoft-building-api/
 npm link
-cd cobalt-io/uoft-course-api/
+cd ../uoft-course-api/
 npm link
-cd cobalt-io/uoft-food-api/
+cd ../uoft-food-api/
 npm link
-cd cobalt-io/user/
+cd ../user/
 npm link
 
-cd cobalt-io/cobalt/
+cd ../cobalt/
 npm link uoft-building-api
 npm link uoft-course-api
 npm link uoft-food-api
 npm link user
 ```
 
-### npm dependencies
+### Install npm dependencies
 
 ```shell
 npm install
