@@ -15,15 +15,13 @@
 
 ### Fork & clone repositories
 
-Fork the cobalt repositories to your own account:
+Fork the cobalt repository to your own account:
 
   - https://github.com/cobalt-io/cobalt
-  - https://github.com/cobalt-io/uoft-scrapers
 
 ```shell
 mkdir cobalt-io && cd cobalt-io
 git clone git@github.com:<user>/cobalt.git
-git clone git@github.com:<user>/uoft-scrapers.git
 ```
 
 ### Install npm dependencies
