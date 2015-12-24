@@ -35,4 +35,4 @@ npm test
 
 ## Submitting
 
-Once you have finished your feature/fix, push it to your forked repository and submit a pull request.
+Once you have finished your feature/fix, push it to your forked repository and submit a pull request detailing your changes.
