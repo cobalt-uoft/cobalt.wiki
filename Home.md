@@ -1,3 +1,5 @@
+# Contributing
+
 Contributing to Cobalt is really easy. Find an [issue](https://github.com/cobalt-uoft/cobalt/issues) that you'd like to try and fix, and then fork this repository to your own GitHub account.
 
 ## Requirements
