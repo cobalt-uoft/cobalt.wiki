@@ -34,7 +34,11 @@ npm run dev
 
 ## Developing
 
-You can now make changes to the source code. Cobalt will automatically update as you make changes to files in the `src/` directory. To test your changes:
+You can now make changes to the source code. Cobalt will automatically update as you make changes to files in the `src/` directory.
+
+## Testing
+
+To test your changes:
 ```bash
 npm test
 ```
