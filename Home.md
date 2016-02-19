@@ -27,7 +27,6 @@ You'll need to set the following environment variable (refer to [this guide](htt
 
 ## Starting
 
-To start your local instance:
 ```bash
 npm run dev
 ```
@@ -38,7 +37,6 @@ You can now make changes to the source code. Cobalt will automatically update as
 
 ## Testing
 
-To test your changes:
 ```bash
 npm test
 ```
