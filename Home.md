@@ -16,8 +16,8 @@ Verify that MongoDB is installed and running. Refer to the [MongoDB installation
 Next, clone your forked repo and install the dependencies:
 
 ```bash
-git clone https://github.com/<USER>/cobalt.git && cd cobalt
-npm install
+$ git clone https://github.com/<USER>/cobalt.git && cd cobalt
+$ npm install
 ```
 
 You'll need to set the following environment variable (refer to [this guide](http://www.schrodinger.com/kb/1842) if you're unsure how to do so).
@@ -28,7 +28,7 @@ You'll need to set the following environment variable (refer to [this guide](htt
 ## Starting
 
 ```bash
-npm run dev
+$ npm run dev
 ```
 
 ## Developing
@@ -38,7 +38,7 @@ You can now make changes to the source code. Cobalt will automatically reload it
 ## Testing
 
 ```bash
-npm test
+$ npm test
 ```
 
 ## Submitting
